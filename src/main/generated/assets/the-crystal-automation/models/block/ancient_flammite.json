@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "the-crystal-automation:block/ancient_flammite"
+  }
+}

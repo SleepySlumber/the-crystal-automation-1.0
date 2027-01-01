@@ -1,0 +1,4 @@
+// 26.3	-999999999-01-01T00:00:00	The Crystal Automation/Tags for minecraft:block
+5d8a37920e8c641fd8de58078d714d66998285b9 data/minecraft/tags/block/mineable/pickaxe.json
+df6ca610f0d4221582fc2f4c7f8a429ab8efbd0a data/minecraft/tags/block/needs_diamond_tool.json
+6bbd9c3053fb2124f578f69b04ab7a0986bc0ede data/minecraft/tags/block/needs_stone_tool.json

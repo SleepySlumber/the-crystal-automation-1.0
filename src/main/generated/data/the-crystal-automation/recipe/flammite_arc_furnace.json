@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "D": "minecraft:diamond",
+    "F": "the-crystal-automation:flammite",
+    "N": "minecraft:netherite_ingot",
+    "R": "minecraft:redstone",
+    "S": "the-crystal-automation:steel_ingot"
+  },
+  "pattern": [
+    "SDS",
+    "RFR",
+    "SNS"
+  ],
+  "result": {
+    "id": "the-crystal-automation:flammite_arc_furnace"
+  }
+}

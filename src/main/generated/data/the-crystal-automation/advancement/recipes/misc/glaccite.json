@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_flammite": {
+      "conditions": {
+        "items": [
+          {
+            "items": "the-crystal-automation:flammite"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "the-crystal-automation:glaccite"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_flammite"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "the-crystal-automation:glaccite"
+    ]
+  }
+}

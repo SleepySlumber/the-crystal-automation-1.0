@@ -1,0 +1,14 @@
+// 26.3	-999999999-01-01T00:00:00	The Crystal Automation/Model Definitions
+36abb5e7b12698045244315af704ded114d030e0 assets/the-crystal-automation/blockstates/ancient_flammite.json
+cebc4f4a6424f3a0d99b5b45aa18bc3e9c093ea5 assets/the-crystal-automation/blockstates/cryo_freezer.json
+f9ba2dd9c2aea831426804715518eaf83b269c94 assets/the-crystal-automation/blockstates/flammite_arc_furnace.json
+42177b4d4d580acc5a656c0576a5162c1f46ab57 assets/the-crystal-automation/items/ancient_flammite.json
+64c110880033e9415290f35ac383f94296022b54 assets/the-crystal-automation/items/cryo_freezer.json
+1f789d8a9bf4f17b9e60d145ddf3e1791b1ff6c8 assets/the-crystal-automation/items/flammite.json
+26d61a9df9846c1c9ff55c7be1b48f52631a779c assets/the-crystal-automation/items/flammite_arc_furnace.json
+9b58f815d7afc9adc1991c04600cd974ab76ed5d assets/the-crystal-automation/items/glaccite.json
+1af26001c13f1bb16990907c49cf4ab5c77d5e85 assets/the-crystal-automation/items/steel_ingot.json
+1ea96c78037220e9d7bea4126c1f7594bb3b48aa assets/the-crystal-automation/models/block/ancient_flammite.json
+0ed6a2a45bbfca6be49e578610e0b06485e12f70 assets/the-crystal-automation/models/item/flammite.json
+1984e42e28a3d98f271cbf352efe268abbac3ea3 assets/the-crystal-automation/models/item/glaccite.json
+fd66818f8db18e0c347f967e7f3bf24f6c046df0 assets/the-crystal-automation/models/item/steel_ingot.json
